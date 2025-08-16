@@ -50,7 +50,7 @@
 
 - [Docker](https://www.docker.com/get-started) instalado
 - [Docker Compose](https://docs.docker.com/compose/install/) instalado
-- Conta no Azure com acesso ao Entra ID (opcional para desenvolvimento)
+- Conta no Azure com acesso ao Entra ID
 
 ## 🚀 Como Executar o Projeto
 
