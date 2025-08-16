@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Backend", "Backend", "{01144F33-F543-409F-86B5-B89B55C1A170}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Frontend", "Frontend", "{FCE18E0E-C390-42F8-BD15-20518238EAC5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{3BD60770-EEC4-4B03-A2CA-E1127279CA94}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureBrasil.Api", "src\AzureBrasil.Api\AzureBrasil.Api.csproj", "{2F465FA5-992B-46AD-889F-8765571D9B6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureBrasil.Web", "src\AzureBrasil.Web\AzureBrasil.Web.csproj", "{66088893-2ACE-4A10-866D-335D6F10664C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2F465FA5-992B-46AD-889F-8765571D9B6D} = {01144F33-F543-409F-86B5-B89B55C1A170}
+		{66088893-2ACE-4A10-866D-335D6F10664C} = {FCE18E0E-C390-42F8-BD15-20518238EAC5}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2F465FA5-992B-46AD-889F-8765571D9B6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F465FA5-992B-46AD-889F-8765571D9B6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F465FA5-992B-46AD-889F-8765571D9B6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F465FA5-992B-46AD-889F-8765571D9B6D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66088893-2ACE-4A10-866D-335D6F10664C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66088893-2ACE-4A10-866D-335D6F10664C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66088893-2ACE-4A10-866D-335D6F10664C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66088893-2ACE-4A10-866D-335D6F10664C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

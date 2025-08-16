@@ -1,0 +1,14 @@
+# Arquivos e pastas a serem ignorados no build do Docker
+node_modules
+npm-debug.log
+dist
+.git
+.gitignore
+README.md
+.env
+.nyc_output
+coverage
+.cache
+.DS_Store
+.vscode
+*.log
